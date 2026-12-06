@@ -34,7 +34,7 @@ income-prediction/
 ├── data/
 │   └── adult.csv          # UCI Adult dataset
 ├── notebook.ipynb          # Full analysis: preprocessing, training, evaluation
-├── report.pdf              # Written report
+├── lab_report.docx              # Written report
 └── README.md
 ```
 
@@ -42,7 +42,7 @@ income-prediction/
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/yourusername/income-prediction.git
+   git clone https://github.com/khadizaSara/income-prediction.git
    cd income-prediction
    ```
 2. Install dependencies:
